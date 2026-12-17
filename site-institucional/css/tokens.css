@@ -1,0 +1,116 @@
+:root {
+  /* Tipografia (Manrope + Geist Mono restrito a codigos tecnicos) */
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Escala estrita de espacamento (base 4px / B2) */
+  --sp-0: 0px;
+  --sp-25: 2px;
+  --sp-50: 4px;
+  --sp-75: 8px;
+  --sp-100: 12px;
+  --sp-200: 16px;
+  --sp-300: 24px;
+  --sp-400: 32px;
+  --sp-500: 40px;
+  --sp-600: 48px;
+  --sp-700: 64px;
+  --sp-800: 80px;
+  --sp-900: 96px;
+
+  /* Paleta derivada diretamente da fachada real e logo da Visao Informatica */
+  --bg-page: #F5F8FC;
+  --bg-surface: #FCFDFE;
+  --bg-well: #EBF0F7;
+  --bg-navy: #002147;
+  --bg-navy-raised: #082D59;
+  --bg-navy-deep: #001836;
+  --bg-nav: rgba(252, 253, 254, 0.94);
+  --bg-drawer: rgba(245, 248, 252, 0.98);
+  --bg-grid-line: rgba(11, 25, 44, 0.035);
+  --bg-zoom: rgba(0, 33, 71, 0.84);
+  --bg-backdrop: rgba(0, 24, 54, 0.72);
+
+  /* Textos e hierarquia neutra fria */
+  --ink: #0B192C;
+  --ink-2: #33455E;
+  --muted: #556882;
+  --ink-on-dark: #F4F7FC;
+  --muted-on-dark: #B9CAE0;
+  --placeholder-on-dark: rgba(185, 202, 224, 0.6);
+
+  /* Bordas e trilhas hairline */
+  --border: rgba(11, 25, 44, 0.1);
+  --border-strong: rgba(11, 25, 44, 0.22);
+  --border-dark: rgba(244, 247, 252, 0.14);
+  --border-dark-strong: rgba(244, 247, 252, 0.3);
+  --pcb-base-stroke: rgba(244, 247, 252, 0.18);
+  --pcb-ring-idle: rgba(244, 247, 252, 0.32);
+  --pcb-core-idle: rgba(244, 247, 252, 0.38);
+
+  /* Acento da marca (azul fachada) e sinal de circuito (amarelo fachada) */
+  --accent: #0A46B0;
+  --accent-hover: #07358A;
+  --accent-ink: #F5F8FC;
+  --accent-soft: #E6EFFD;
+  --signal: #F5C400;
+  --signal-soft: rgba(245, 196, 0, 0.14);
+
+  /* Feedback semantico */
+  --error: #B91C1C;
+  --error-on-dark: #FCA5A5;
+  --success: #15803D;
+  --success-on-dark: #86EFAC;
+
+  /* Raios (escala coerente para aninhamento) */
+  --rad-sm: 4px;
+  --rad-md: 8px;
+  --rad-lg: 12px;
+  --rad-xl: 16px;
+  --rad-2xl: 20px;
+  --rad-full: 9999px;
+
+  /* Sombras neutras discretas */
+  --shadow-nav: 0 10px 30px rgba(0, 33, 71, 0.12);
+  --shadow-stage: 0 18px 44px rgba(0, 33, 71, 0.09);
+  --shadow-float: 0 12px 28px rgba(0, 24, 54, 0.24);
+  --shadow-dialog: 0 24px 64px rgba(0, 24, 54, 0.32);
+
+  /* MicroKit Modelo A (Aurora CTA, Hover Glide, Preview Toolbar) */
+  --aurora-bg-top: #1464D2;
+  --aurora-bg-bottom: #083B96;
+  --aurora-glow: rgba(255, 255, 255, 0.56);
+  --aurora-rim: rgba(255, 255, 255, 0.52);
+  --aurora-shadow: 0 10px 22px rgba(0, 33, 71, 0.24), -3px -3px 4px inset rgba(191, 229, 251, 0.36), 4px 4px 4px inset rgba(7, 45, 118, 0.26);
+  --glide-fill: rgba(10, 70, 176, 0.1);
+  --toolbar-idle: rgba(252, 253, 254, 0.68);
+  --toolbar-shadow: 0 10px 24px rgba(0, 24, 54, 0.26);
+  --tip-shadow: 0 8px 18px rgba(0, 24, 54, 0.34);
+
+  /* Indicador glass da barra superior */
+  --nav-glass-fill: rgba(218, 229, 245, 0.58);
+  --nav-glass-border: rgba(255, 255, 255, 0.78);
+  --nav-glass-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), inset 0 -1px 0 rgba(10, 70, 176, 0.08), 0 4px 12px rgba(0, 33, 71, 0.07);
+
+  /* Motion (desaceleracao ponderada) */
+  --curve: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 240ms;
+  --dur-hover: 300ms;
+  --dur-layout: 500ms;
+
+  /* Hairline Workbench Tokens */
+  --hairline-plate: #FCFDFE;
+  --hairline-hi: #0A46B0;
+  --hairline-edge: #0B192C;
+  --hairline-mid: #556882;
+  --hairline-lo: #D4DFEE;
+
+  /* Camadas */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-float: 350;
+  --z-header: 400;
+  --z-drawer: 450;
+  --z-progress: 900;
+  --z-skip: 950;
+}

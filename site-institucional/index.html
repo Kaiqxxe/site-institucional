@@ -1,115 +1,796 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Visao Informática</title>
-  <!-- Bootstrap CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-  <!-- Estilo personalizado -->
+  <title>Visão Informática | Assistência Técnica em Pimenta Bueno com Laudo e Garantia</title>
+  <meta name="description" content="Assistência técnica em computadores, notebooks, nobreaks e impressoras na Visão Informática em Pimenta Bueno, RO. Diagnóstico em bancada com laudo, garantia e orçamento transparente na Av. Presidente Kennedy, 292.">
+  <meta name="theme-color" content="#002147">
+  <meta property="og:title" content="Visão Informática | Assistência Técnica em Pimenta Bueno com Laudo e Garantia">
+  <meta property="og:description" content="Diagnóstico, manutenção e upgrades para computadores, notebooks, nobreaks e impressoras com atendimento presencial na Av. Presidente Kennedy, 292.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Visão Informática">
+  <meta property="og:image" content="img/fachada-atual.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="img/logo-visao.png">
+  <link rel="apple-touch-icon" href="img/logo-visao.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
   <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "name": "Visão Informática",
+        "description": "Assistência técnica especializada em computadores, notebooks, nobreaks e impressoras com atendimento presencial em Pimenta Bueno, RO.",
+        "image": "img/fachada-atual.jpeg",
+        "logo": "img/logo-visao.png",
+        "telephone": "+55-69-3451-7869",
+        "email": "suporte@visaoinformaticapb.com.br",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Presidente Kennedy, 292",
+          "addressLocality": "Pimenta Bueno",
+          "addressRegion": "RO",
+          "addressCountry": "BR"
+        },
+        "areaServed": "Pimenta Bueno, RO",
+        "sameAs": [
+          "https://www.instagram.com/visaoinformatica/",
+          "https://www.facebook.com/VisaoInformaticaPB"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Serviços de Assistência Técnica em Bancada",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Assistência técnica em Computadores" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Assistência técnica em Notebooks" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manutenção e troca de bateria em Nobreaks" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manutenção em Impressoras jato de tinta e laser" } }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Quais equipamentos vocês reparam na loja?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Atendemos computadores desktop, notebooks, nobreaks e impressoras jato de tinta e laser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vocês realizam upgrades de SSD e memória RAM?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Instalamos SSDs, ampliamos memória RAM e realizamos formatação completa preservando arquivos importantes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vocês fazem troca de bateria e reparo em nobreaks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Realizamos teste de autonomia, calibração, reparo eletrônico e substituição de baterias."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como funciona a avaliação técnica antes do reparo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Realizamos o diagnóstico em bancada e apresentamos o orçamento transparente antes de qualquer troca de peça."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual o endereço para levar o equipamento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nossa loja fica na Av. Presidente Kennedy, 292, em Pimenta Bueno, RO, com atendimento direto no balcão."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como solicito um orçamento rápido?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Envie mensagem pelo WhatsApp (69) 3451-7869 ou monte o resumo do seu equipamento na triagem rápida na página."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
+  <svg class="svg-sprite" width="0" height="0" aria-hidden="true">
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path fill="#25D366" d="M12 2a10 10 0 0 0-8.65 15.02L2.1 21.9l5.02-1.28A10 10 0 1 0 12 2z"/>
+      <path fill="#FFFFFF" d="M16.94 14.87c-.24-.12-1.41-.7-1.63-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06a6.56 6.56 0 0 1-1.93-1.19 7.22 7.22 0 0 1-1.33-1.66c-.14-.24-.01-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.19-.47-.39-.41-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.52.1.46-.07 1.41-.58 1.61-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28z"/>
+    </symbol>
+  </svg>
 
-  <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
-    <div class="container">
-      <a class="navbar-brand" href="#">
-  <img src="img/visao logo.png" alt="Visão Informática" height="40">
-</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
-          <li class="nav-item"><a class="nav-link" href="planos.html">Planos</a></li>
-          <li class="nav-item"><a class="nav-link" href="#links">Links Úteis</a></li>
+  <a class="skip button-sm" href="#conteudo">Ir para o conteúdo</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <div class="site-header">
+    <nav class="nav-bar" aria-label="Navegação principal">
+      <a class="nav-brand" href="#inicio" aria-label="Visão Informática, voltar ao início">
+        <img src="img/logo-visao.png" alt="Visão Informática" width="132" height="36">
+      </a>
+
+      <div class="nav-links-wrap">
+        <span class="nav-marker" data-nav-marker aria-hidden="true"></span>
+        <ul class="nav-links">
+          <li><a class="body-5" href="#processo">Processo</a></li>
+          <li><a class="body-5" href="#servicos">Bancada</a></li>
+          <li><a class="body-5" href="#sobre">A loja</a></li>
+          <li><a class="body-5" href="#faq">Dúvidas</a></li>
         </ul>
       </div>
+
+      <div class="nav-right">
+        <a class="nav-phone body-5 tnums" href="tel:+556934517869">
+          <i class="ph ph-phone" aria-hidden="true"></i>
+          <span>(69) 3451-7869</span>
+        </a>
+        <a class="btn btn--sm button-sm" href="#contato">
+          <svg class="app-icon app-icon--sm" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+          <span>Orçamento<span class="nav-cta-text-long"> no WhatsApp</span></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Abrir menu">
+          <span class="nav-toggle-lines" aria-hidden="true">
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+          </span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <ul class="mobile-drawer-list">
+      <li><a class="mobile-drawer-link heading-3" href="#inicio">Início</a></li>
+      <li><a class="mobile-drawer-link heading-3" href="#processo">Como trabalhamos</a></li>
+      <li><a class="mobile-drawer-link heading-3" href="#servicos">Bancada e serviços</a></li>
+      <li><a class="mobile-drawer-link heading-3" href="#sobre">Sobre a loja</a></li>
+      <li><a class="mobile-drawer-link heading-3" href="#faq">Perguntas frequentes</a></li>
+    </ul>
+    <div class="mobile-drawer-foot">
+      <a class="btn btn--lg button-md" href="#contato">
+        <svg class="app-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+        <span>Solicitar avaliação no WhatsApp</span>
+      </a>
+      <p class="caption-2 text-muted">Av. Presidente Kennedy, 292, Pimenta Bueno, RO</p>
     </div>
-  </nav>
+  </div>
 
-  <!-- Hero -->
-  <header class="bg-dark text-white text-center p-5">
-    <div class="container">
-      <h1 class="fw-bold">Bem-vindo à Visão Informática</h1>
-      <p class="lead">Prestando serviço de qualidade e gerando confiança aos nossos clientes</p>
-      <a href="https://api.whatsapp.com/send?phone=556934517869" target="_blank" 
-   class="btn btn-light btn-whatsapp mt-3">
-  <i class="bi bi-whatsapp text-success fs-5"></i>
-  Entre em contato
-</a>
+  <main id="conteudo">
+    <!-- SECAO 1: HERO ARQUITETONICO -->
+    <header class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <a class="hero-location caption-2" href="https://www.google.com/maps/search/?api=1&query=Av.+Presidente+Kennedy,+292,+Pimenta+Bueno,+RO" target="_blank" rel="noopener">
+            <i class="ph ph-map-pin" aria-hidden="true"></i>
+            <span>Av. Presidente Kennedy, 292, Pimenta Bueno, RO</span>
+          </a>
 
+          <h1 class="heading-1 hero-title">Assistência técnica em Pimenta&nbsp;Bueno, com laudo e&nbsp;garantia</h1>
 
+          <p class="title-2 hero-sub">Diagnóstico, manutenção e upgrades para computadores, notebooks, nobreaks e impressoras com orçamento claro antes de qualquer reparo.</p>
 
-    </div>
-  </header>
+          <div class="hero-actions">
+            <a class="btn btn--lg btn--aurora button-md" href="https://api.whatsapp.com/send?phone=556934517869" target="_blank" rel="noopener">
+              <span class="aurora-rim" aria-hidden="true"></span>
+              <span class="aurora-bloom" aria-hidden="true"></span>
+              <svg class="app-icon aurora-content" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+              <span class="aurora-content">Agendar avaliação no WhatsApp</span>
+            </a>
+            <a class="mk-read-swap button-md" href="#servicos">
+              <span class="mk-read-swap-track">
+                <i class="ph ph-arrow-right mk-swap-in" aria-hidden="true"></i>
+                <span>Explorar a bancada</span>
+                <i class="ph ph-arrow-right mk-swap-out" aria-hidden="true"></i>
+              </span>
+            </a>
+          </div>
 
-  <!-- Seção Sobre -->
-  <section id="sobre" class="py-5">
-    <div class="container">
-      <div class="row align-items-center">
-        <div class="col-md-6">
-          <h2 class="fw-bold text-primary">Nossa História</h2>
-          <p>Somos uma empresa dedicada a fornecer soluções inovadoras. Nossa trajetória é marcada pela confiança de nossos clientes e pelo compromisso em sempre entregar qualidade.</p>
+          <div class="hero-bench-index">
+            <span class="hero-bench-label caption-2">Selecione o equipamento para ver os procedimentos</span>
+            <div class="hero-bench-chips" data-hover-glide>
+              <span class="mk-glide-mask" data-glide-mask aria-hidden="true">
+                <span class="mk-glide-blob" data-glide-blob></span>
+              </span>
+              <button class="bench-jump-chip body-5" type="button" data-jump-service="computadores" data-glide-card>
+                <i class="ph ph-desktop" aria-hidden="true"></i>
+                <span>Computadores</span>
+              </button>
+              <button class="bench-jump-chip body-5" type="button" data-jump-service="notebooks" data-glide-card>
+                <i class="ph ph-laptop" aria-hidden="true"></i>
+                <span>Notebooks</span>
+              </button>
+              <button class="bench-jump-chip body-5" type="button" data-jump-service="nobreaks" data-glide-card>
+                <i class="ph ph-battery-charging" aria-hidden="true"></i>
+                <span>Nobreaks</span>
+              </button>
+              <button class="bench-jump-chip body-5" type="button" data-jump-service="impressoras" data-glide-card>
+                <i class="ph ph-printer" aria-hidden="true"></i>
+                <span>Impressoras</span>
+              </button>
+            </div>
+          </div>
         </div>
-        <div class="col-md-6">
-          <div id="carouselFotos" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
-            <div class="carousel-inner">
-              <div class="carousel-item active">
-                <img src="img/foto visao.jpeg" class="d-block w-100 rounded shadow" alt="Nossa empresa">
+
+        <div class="hero-stage">
+          <div class="hero-photo-frame">
+            <div class="hero-photo-main mk-preview-host">
+              <img src="img/fachada-atual.jpeg" alt="Fachada atual da Visão Informática na Av. Presidente Kennedy, 292 em Pimenta Bueno" width="1600" height="900" fetchpriority="high">
+              <div class="mk-preview-dock">
+                <div class="mk-preview-pill" role="toolbar" aria-label="Atalhos rápidos da fachada">
+                  <div class="mk-preview-actions">
+                    <button class="mk-preview-action" type="button" data-lightbox-src="img/fachada-atual.jpeg" data-lightbox-alt="Fachada atual da Visão Informática na Av. Presidente Kennedy, 292" data-lightbox-caption="Fachada atual da Visão Informática na Av. Presidente Kennedy, 292, Pimenta Bueno, RO." aria-label="Ampliar foto da fachada">
+                      <span class="mk-preview-tip caption-4" aria-hidden="true">Ampliar foto</span>
+                      <i class="ph ph-arrows-out-simple" aria-hidden="true"></i>
+                    </button>
+                    <a class="mk-preview-action" href="https://www.google.com/maps/search/?api=1&query=Av.+Presidente+Kennedy,+292,+Pimenta+Bueno,+RO" target="_blank" rel="noopener" aria-label="Abrir localização no Google Maps">
+                      <span class="mk-preview-tip caption-4" aria-hidden="true">Google Maps</span>
+                      <i class="ph ph-map-pin" aria-hidden="true"></i>
+                    </a>
+                    <a class="mk-preview-action" href="tel:+556934517869" aria-label="Ligar para (69) 3451-7869">
+                      <span class="mk-preview-tip caption-4" aria-hidden="true">Ligar agora</span>
+                      <i class="ph ph-phone" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </div>
               </div>
-              <div class="carousel-item">
-                <img src="img/loja interno.jpeg" class="d-block w-100 rounded shadow" alt="Serviços">
+            </div>
+            <div class="hero-sub-bar">
+              <div class="hero-inset-img">
+                <img src="img/interior-loja.jpeg" alt="Interior e balcão de atendimento da Visão Informática" width="600" height="375">
               </div>
-              <div class="carousel-item">
-                <img src="img/faixada antiga.webp" class="d-block w-100 rounded shadow" alt="Serviços">
-              </div>
-              <div class="carousel-item">
-                <img src="img/servico2.jpg" class="d-block w-100 rounded shadow" alt="Equipamentos">
+              <div class="hero-sub-copy">
+                <span class="title-3">Balcão presencial na sede atual</span>
+                <p class="caption-2">Atendimento direto com técnicos especializados em Pimenta Bueno.</p>
+                <a class="hero-maps-link caption-2" href="https://www.google.com/maps/search/?api=1&query=Av.+Presidente+Kennedy,+292,+Pimenta+Bueno,+RO" target="_blank" rel="noopener">
+                  <span>Abrir endereço no Google Maps</span>
+                  <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                </a>
               </div>
             </div>
           </div>
         </div>
       </div>
+    </header>
+
+    <!-- SECAO 2: TRILHA DO ATENDIMENTO COM CIRCUITO 45° ANIMADO NO SCROLL -->
+    <section class="sec sec--dark process-band" id="processo">
+      <div class="container">
+        <div class="process-head">
+          <h2 class="heading-2">Como o seu equipamento passa pela bancada</h2>
+          <p class="body-3">Fluxo técnico sem intermediários para residências e escritórios em Pimenta Bueno, com validação funcional antes da devolução.</p>
+        </div>
+
+        <div class="pcb-track-wrap" aria-hidden="true">
+          <svg class="pcb-track-svg" viewBox="0 0 1176 44" preserveAspectRatio="none">
+            <path class="pcb-base" d="M 10 22 H 170 L 188 8 H 348 L 366 22 H 572 L 590 36 H 750 L 768 22 H 1166"/>
+            <path class="pcb-signal" d="M 10 22 H 170 L 188 8 H 348 L 366 22 H 572 L 590 36 H 750 L 768 22 H 1166"/>
+            <g class="pcb-node is-lit">
+              <circle class="pcb-node-ring" cx="10" cy="22" r="8"/>
+              <circle class="pcb-node-core" cx="10" cy="22" r="3"/>
+            </g>
+            <g class="pcb-node">
+              <circle class="pcb-node-ring" cx="403" cy="22" r="8"/>
+              <circle class="pcb-node-core" cx="403" cy="22" r="3"/>
+            </g>
+            <g class="pcb-node">
+              <circle class="pcb-node-ring" cx="806" cy="22" r="8"/>
+              <circle class="pcb-node-core" cx="806" cy="22" r="3"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="process-steps">
+          <article class="process-step">
+            <h3 class="title-1 process-heading"><span class="process-num mono">01</span><span>Triagem no balcão ou WhatsApp</span></h3>
+            <p class="body-6">Recebemos computadores, notebooks, nobreaks e impressoras diretamente na loja ou iniciamos a triagem online pelo WhatsApp.</p>
+          </article>
+
+          <article class="process-step">
+            <h3 class="title-1 process-heading"><span class="process-num mono">02</span><span>Diagnóstico e orçamento claro</span></h3>
+            <p class="body-6">Avaliamos o equipamento em bancada e explicamos os valores e peças necessárias antes de qualquer aprovação de reparo.</p>
+          </article>
+
+          <article class="process-step">
+            <h3 class="title-1 process-heading"><span class="process-num mono">03</span><span>Execução e testes em bancada</span></h3>
+            <p class="body-6">Realizamos reparos eletrônicos, upgrades e higienização com verificação funcional e térmica rigorosa antes da entrega.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECAO 3: LABORATORIO INTERATIVO — BANCADA ISOMETRICA + DOSSIE TECNICO -->
+    <section class="sec" id="servicos">
+      <div class="container">
+        <div class="sec-head-split">
+          <h2 class="heading-2">Especialidades técnicas em bancada</h2>
+          <p class="body-3">Clique em um equipamento na bancada isométrica ou nas categorias abaixo para consultar os procedimentos realizados na loja.</p>
+        </div>
+
+        <div class="lab-grid">
+          <figure class="bancada-panel">
+            <div class="bancada-top">
+              <span class="title-3">Bancada técnica interativa</span>
+              <div class="bancada-top-controls">
+                <span class="code-chip caption-4 mono" data-bancada-read aria-live="polite">PC 01</span>
+                <button class="btn btn--ghost btn--sm button-sm" type="button" data-bancada-tour aria-pressed="false">Demonstrar</button>
+              </div>
+            </div>
+
+            <div class="bancada-stage" data-bancada-mount tabindex="0" aria-label="Bancada interativa de equipamentos. Use o mouse ou as setas do teclado para alternar."></div>
+
+            <div class="bancada-tabs" role="tablist" aria-label="Selecionar equipamento na bancada">
+              <button class="bancada-tab body-5" type="button" role="tab" aria-selected="true" data-bancada-tab="computadores">Computadores</button>
+              <button class="bancada-tab body-5" type="button" role="tab" aria-selected="false" data-bancada-tab="notebooks">Notebooks</button>
+              <button class="bancada-tab body-5" type="button" role="tab" aria-selected="false" data-bancada-tab="nobreaks">Nobreaks</button>
+              <button class="bancada-tab body-5" type="button" role="tab" aria-selected="false" data-bancada-tab="impressoras">Impressoras</button>
+            </div>
+          </figure>
+
+          <article class="dossier-panel" aria-live="polite">
+            <div class="dossier-head">
+              <div class="dossier-meta-row">
+                <span class="code-chip caption-4 mono" data-dossier-code>PC 01</span>
+                <span class="caption-2 text-muted" data-dossier-category>Desktops em bancada</span>
+              </div>
+              <h3 class="heading-4" data-dossier-title>Computadores</h3>
+              <p class="body-3 dossier-lead" data-dossier-lead>Assistência técnica completa em computadores de mesa para residências e escritórios.</p>
+            </div>
+
+            <ul class="spec-list body-2" data-dossier-list>
+              <li><i class="ph ph-check-circle" aria-hidden="true"></i><span>Formatação e reinstalação do sistema com preservação de arquivos</span></li>
+              <li><i class="ph ph-check-circle" aria-hidden="true"></i><span>Upgrades de memória RAM, HD e SSD</span></li>
+              <li><i class="ph ph-check-circle" aria-hidden="true"></i><span>Montagem personalizada de equipamentos</span></li>
+              <li><i class="ph ph-check-circle" aria-hidden="true"></i><span>Limpeza interna completa e prevenção térmica</span></li>
+              <li><i class="ph ph-check-circle" aria-hidden="true"></i><span>Diagnóstico e reparo de componentes</span></li>
+            </ul>
+
+            <div class="dossier-foot">
+              <a class="btn btn--lg button-md" data-dossier-cta href="https://api.whatsapp.com/send?phone=556934517869&text=Ol%C3%A1!%20Preciso%20de%20atendimento%20t%C3%A9cnico%20para%20Computador." target="_blank" rel="noopener">
+                <svg class="app-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+                <span data-dossier-cta-text>Orçar computador no WhatsApp</span>
+              </a>
+              <p class="caption-2 dossier-note">Nenhuma peça é trocada sem diagnóstico prévio e autorização expressa do cliente.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="catalog-strip" aria-label="Visão geral das quatro linhas atendidas">
+          <button class="catalog-card is-active" type="button" data-catalog-card="computadores">
+            <div class="catalog-card-top">
+              <i class="ph ph-desktop" aria-hidden="true"></i>
+              <span class="caption-4 mono text-muted">PC 01</span>
+            </div>
+            <span class="title-3">Computadores</span>
+            <p class="body-6">Formatação, SSD, memória RAM, montagem personalizada e reparo de hardware.</p>
+          </button>
+
+          <button class="catalog-card" type="button" data-catalog-card="notebooks">
+            <div class="catalog-card-top">
+              <i class="ph ph-laptop" aria-hidden="true"></i>
+              <span class="caption-4 mono text-muted">NB 02</span>
+            </div>
+            <span class="title-3">Notebooks</span>
+            <p class="body-6">Tela, teclado, touchpad, pasta térmica, conectores, baterias e fontes.</p>
+          </button>
+
+          <button class="catalog-card" type="button" data-catalog-card="nobreaks">
+            <div class="catalog-card-top">
+              <i class="ph ph-battery-charging" aria-hidden="true"></i>
+              <span class="caption-4 mono text-muted">UPS 03</span>
+            </div>
+            <span class="title-3">Nobreaks</span>
+            <p class="body-6">Troca de bateria, teste de autonomia, calibração, estabilização e revisão de placas.</p>
+          </button>
+
+          <button class="catalog-card" type="button" data-catalog-card="impressoras">
+            <div class="catalog-card-top">
+              <i class="ph ph-printer" aria-hidden="true"></i>
+              <span class="caption-4 mono text-muted">PRT 04</span>
+            </div>
+            <span class="title-3">Impressoras</span>
+            <p class="body-6">Jato de tinta e laser: sensores, cabeçotes, desobstrução e configuração em rede.</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECAO 4: MOMENTO EDITORIAL — TAGLINE REVEAL NO SCROLL -->
+    <section class="sec sec--well manifesto-sec" id="compromisso">
+      <div class="container">
+        <div class="manifesto-inner">
+          <p class="heading-2 tagline-reveal" data-tagline-reveal>Diagnóstico em bancada, preservação dos seus arquivos e orçamento transparente antes de qualquer troca de componente.</p>
+          <div class="manifesto-foot">
+            <span class="body-5">Atendimento direto no balcão para residências e empresas em Pimenta Bueno, RO</span>
+            <a class="text-action button-sm" href="#contato">
+              <span>Solicitar avaliação</span>
+              <i class="ph ph-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECAO 5: ESTRUTURA REAL E TRAJETORIA EM PIMENTA BUENO -->
+    <section class="sec sec--surface" id="sobre">
+      <div class="container">
+        <div class="story-grid-head">
+          <div>
+            <h2 class="heading-2">Estrutura própria e trajetória em Pimenta&nbsp;Bueno</h2>
+            <div class="story-address-progression caption-2">
+              <span class="address-pill">Av. Presidente Dutra, 439, Sala 01</span>
+              <i class="ph ph-arrow-right" aria-hidden="true"></i>
+              <span class="address-pill address-pill--now">Av. Presidente Kennedy, 292</span>
+            </div>
+          </div>
+
+          <div class="story-paragraphs body-3">
+            <p>Desde os primeiros atendimentos na Av. Presidente Dutra, 439 até nossa sede atual na Av. Presidente Kennedy, 292, construímos em Pimenta Bueno uma trajetória pautada pela confiança, agilidade e atendimento direto no balcão.</p>
+            <p>Nossa missão é trabalhar com excelência técnica, responsabilidade e transparência, oferecendo suporte completo para computadores, notebooks, nobreaks e impressoras de residências e empresas da região.</p>
+          </div>
+        </div>
+
+        <div class="photo-bento">
+          <figure class="story-figure story-figure--wide">
+            <button class="story-figure-btn" type="button" data-lightbox-src="img/interior-loja.jpeg" data-lightbox-alt="Interior da sede atual da Visão Informática" data-lightbox-caption="Estrutura interna atual e balcão de atendimento na Av. Presidente Kennedy, 292." aria-label="Ampliar foto do interior atual da loja">
+              <img src="img/interior-loja.jpeg" alt="Interior da loja atual da Visão Informática na Av. Presidente Kennedy, 292" width="1600" height="900" loading="lazy" decoding="async">
+              <span class="zoom-hint" aria-hidden="true"><i class="ph ph-arrows-out-simple"></i></span>
+            </button>
+            <figcaption class="caption-2">Estrutura interna atual e balcão de atendimento na Av. Presidente Kennedy, 292.</figcaption>
+          </figure>
+
+          <figure class="story-figure story-figure--mid">
+            <button class="story-figure-btn" type="button" data-lightbox-src="img/fachada-antiga.webp" data-lightbox-alt="Placa original da Visão Informática na Av. Presidente Dutra" data-lightbox-caption="Placa original na Av. Presidente Dutra, 439, Sala 01, no início das atividades." aria-label="Ampliar foto da placa original">
+              <img src="img/fachada-antiga.webp" alt="Placa original da Visão Informática na Av. Presidente Dutra, 439, Sala 01" width="680" height="382" loading="lazy" decoding="async">
+              <span class="zoom-hint" aria-hidden="true"><i class="ph ph-arrows-out-simple"></i></span>
+            </button>
+            <figcaption class="caption-2">Placa original na Av. Presidente Dutra, 439, Sala 01, no início das atividades.</figcaption>
+          </figure>
+
+          <figure class="story-figure story-figure--portrait">
+            <button class="story-figure-btn" type="button" data-lightbox-src="img/primeira-fachada.webp" data-lightbox-alt="Primeira fachada comercial da Visão Informática" data-lightbox-caption="Primeira fachada comercial em Pimenta Bueno antes da mudança para a sede atual." aria-label="Ampliar foto da primeira fachada comercial">
+              <img class="img-pos-storefront" src="img/primeira-fachada.webp" alt="Primeira fachada comercial da Visão Informática em Pimenta Bueno" width="287" height="510" loading="lazy" decoding="async">
+              <span class="zoom-hint" aria-hidden="true"><i class="ph ph-arrows-out-simple"></i></span>
+            </button>
+            <figcaption class="caption-2">Primeira fachada comercial em Pimenta Bueno antes da mudança para a sede atual.</figcaption>
+          </figure>
+        </div>
+
+        <div class="pillars-row">
+          <div class="pillar-item">
+            <div class="pillar-icon"><i class="ph ph-clipboard-text" aria-hidden="true"></i></div>
+            <h3 class="title-3">Diagnóstico transparente</h3>
+            <p class="body-6">Avaliação criteriosa em bancada com orçamento explicado antes de qualquer troca de componente.</p>
+          </div>
+
+          <div class="pillar-item">
+            <div class="pillar-icon"><i class="ph ph-cpu" aria-hidden="true"></i></div>
+            <h3 class="title-3">Upgrades de desempenho</h3>
+            <p class="body-6">Instalação de SSD, ampliação de memória RAM e ajustes técnicos para recuperar velocidade real.</p>
+          </div>
+
+          <div class="pillar-item">
+            <div class="pillar-icon"><i class="ph ph-fan" aria-hidden="true"></i></div>
+            <h3 class="title-3">Limpeza e proteção</h3>
+            <p class="body-6">Higienização interna, substituição de pasta térmica e preservação segura dos arquivos do usuário.</p>
+          </div>
+
+          <div class="pillar-item">
+            <div class="pillar-icon"><i class="ph ph-storefront" aria-hidden="true"></i></div>
+            <h3 class="title-3">Atendimento presencial</h3>
+            <p class="body-6">Balcão direto com técnicos especializados na loja, garantindo acompanhamento ágil e sem intermediários.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECAO 6: FAQ EM SPLIT STICKY -->
+    <section class="sec" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-sticky">
+          <h2 class="heading-2">Perguntas frequentes</h2>
+          <p class="body-3">Respostas objetivas sobre os equipamentos atendidos, upgrades e avaliação técnica presencial na loja.</p>
+
+          <div class="faq-side-cta">
+            <span class="title-3">Precisa tirar uma dúvida específica?</span>
+            <p class="body-6">Envie o sintoma do equipamento direto para a nossa equipe técnica pelo WhatsApp.</p>
+            <a class="btn btn--sm button-sm" href="https://api.whatsapp.com/send?phone=556934517869" target="_blank" rel="noopener">
+              <svg class="app-icon app-icon--sm" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+              <span>Falar no WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-row" open>
+            <summary class="title-2">
+              <span>Quais equipamentos vocês reparam na loja?</span>
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </summary>
+            <p class="body-3 faq-answer">Atendemos computadores desktop, notebooks, nobreaks e impressoras jato de tinta e laser.</p>
+          </details>
+
+          <details class="faq-row">
+            <summary class="title-2">
+              <span>Vocês realizam upgrades de SSD e memória RAM?</span>
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </summary>
+            <p class="body-3 faq-answer">Sim. Instalamos SSDs, ampliamos memória RAM e realizamos formatação completa preservando arquivos importantes.</p>
+          </details>
+
+          <details class="faq-row">
+            <summary class="title-2">
+              <span>Vocês fazem troca de bateria e reparo em nobreaks?</span>
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </summary>
+            <p class="body-3 faq-answer">Sim. Realizamos teste de autonomia, calibração, reparo eletrônico e substituição de baterias.</p>
+          </details>
+
+          <details class="faq-row">
+            <summary class="title-2">
+              <span>Como funciona a avaliação técnica antes do reparo?</span>
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </summary>
+            <p class="body-3 faq-answer">Realizamos o diagnóstico em bancada e apresentamos o orçamento transparente antes de qualquer troca de peça.</p>
+          </details>
+
+          <details class="faq-row">
+            <summary class="title-2">
+              <span>Qual o endereço para levar o equipamento?</span>
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </summary>
+            <p class="body-3 faq-answer">Nossa loja fica na Av. Presidente Kennedy, 292, em Pimenta Bueno, RO, com atendimento direto no balcão.</p>
+          </details>
+
+          <details class="faq-row">
+            <summary class="title-2">
+              <span>Como solicito um orçamento rápido?</span>
+              <i class="ph ph-caret-down" aria-hidden="true"></i>
+            </summary>
+            <p class="body-3 faq-answer tnums">Envie mensagem pelo WhatsApp (69) 3451-7869 ou monte o resumo do seu equipamento na triagem rápida abaixo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- LINHA DE CIRCUITO 45° NA TRANSICAO PARA CONTATO -->
+    <div class="contact-circuit-bar" aria-hidden="true">
+      <svg viewBox="0 0 1440 18" preserveAspectRatio="none">
+        <path d="M 0 14 H 420 L 434 4 H 1006 L 1020 14 H 1440" fill="none" stroke="#F5C400" stroke-width="2"/>
+      </svg>
     </div>
-  </section>
 
-  <!-- Seção Contato -->
-  <section id="contato" class="bg-primary text-white py-5">
-    <div class="container text-center">
-      <h2 class="fw-bold">Contato</h2>
-      <p>Email: suporte@visaoinformaticapb.com.br | Telefone: (69) 3451-7869</p>
-      <p>Endereço: Av Presidente Kennedy, 292 - Pimenta Bueno/RO</p>
-    </div>
-  </section>
+    <!-- SECAO 7: CONTATO + TRIAGEM INTERATIVA WHATSAPP -->
+    <section class="sec sec--dark contact-sec" id="contato">
+      <div class="container contact-grid">
+        <div>
+          <div class="contact-intro">
+            <h2 class="heading-2">Fale direto com a nossa bancada</h2>
+            <p class="body-3">Atendimento presencial em Pimenta Bueno ou triagem inicial pelo WhatsApp para computadores, notebooks, nobreaks e impressoras.</p>
+          </div>
 
-  <!-- Links Úteis -->
-  <section id="links" class="py-5">
-    <div class="container text-center">
-      <h2 class="fw-bold text-primary">Nossas redes sociais</h2>
-      <div class="d-flex justify-content-center gap-3 flex-wrap mt-3">
-        <a href="https://www.facebook.com/VisaoInformaticaPB" target="_blank" class="btn btn-outline-primary">
-    <i class="bi bi-facebook"></i> Facebook
-</a>
-<a href="https://www.instagram.com/visaoinformatica/" target="_blank" class="btn btn-outline-primary">
-    <i class="bi bi-instagram"></i> Instagram
-</a>
+          <dl class="channel-list">
+            <div class="channel-card">
+              <dt class="channel-head caption-2">
+                <i class="ph ph-phone-call" aria-hidden="true"></i>
+                <span>Telefone e WhatsApp</span>
+              </dt>
+              <dd>
+                <a class="channel-val title-2 tnums" href="https://api.whatsapp.com/send?phone=556934517869" target="_blank" rel="noopener">(69) 3451-7869</a>
+                <div class="channel-actions">
+                  <a class="btn btn--on-dark btn--sm button-sm" href="https://api.whatsapp.com/send?phone=556934517869" target="_blank" rel="noopener">WhatsApp</a>
+                  <a class="btn btn--dark-outline btn--sm button-sm" href="tel:+556934517869">Ligar</a>
+                  <button class="btn btn--dark-outline btn--sm button-sm" type="button" data-copy="(69) 3451-7869">Copiar</button>
+                </div>
+              </dd>
+            </div>
 
+            <div class="channel-card">
+              <dt class="channel-head caption-2">
+                <i class="ph ph-envelope-simple" aria-hidden="true"></i>
+                <span>E-mail de suporte</span>
+              </dt>
+              <dd>
+                <a class="channel-val title-3" href="mailto:suporte@visaoinformaticapb.com.br">suporte@visaoinformaticapb.com.br</a>
+                <div class="channel-actions">
+                  <a class="btn btn--on-dark btn--sm button-sm" href="mailto:suporte@visaoinformaticapb.com.br">Enviar e-mail</a>
+                  <button class="btn btn--dark-outline btn--sm button-sm" type="button" data-copy="suporte@visaoinformaticapb.com.br">Copiar</button>
+                </div>
+              </dd>
+            </div>
+
+            <div class="channel-card">
+              <dt class="channel-head caption-2">
+                <i class="ph ph-map-pin" aria-hidden="true"></i>
+                <span>Endereço da loja</span>
+              </dt>
+              <dd>
+                <a class="channel-val title-3" href="https://www.google.com/maps/search/?api=1&query=Av.+Presidente+Kennedy,+292,+Pimenta+Bueno,+RO" target="_blank" rel="noopener">Av. Presidente Kennedy, 292, Pimenta Bueno, RO</a>
+                <div class="channel-actions">
+                  <a class="btn btn--on-dark btn--sm button-sm" href="https://www.google.com/maps/search/?api=1&query=Av.+Presidente+Kennedy,+292,+Pimenta+Bueno,+RO" target="_blank" rel="noopener">Abrir no Maps</a>
+                  <button class="btn btn--dark-outline btn--sm button-sm" type="button" data-copy="Av. Presidente Kennedy, 292, Pimenta Bueno, RO">Copiar</button>
+                </div>
+              </dd>
+            </div>
+          </dl>
+
+          <div class="social-row">
+            <a class="btn btn--dark-outline btn--sm button-sm" href="https://www.instagram.com/visaoinformatica/" target="_blank" rel="noopener">
+              <i class="ph ph-instagram-logo" aria-hidden="true"></i>
+              <span>Instagram</span>
+            </a>
+            <a class="btn btn--dark-outline btn--sm button-sm" href="https://www.facebook.com/VisaoInformaticaPB" target="_blank" rel="noopener">
+              <i class="ph ph-facebook-logo" aria-hidden="true"></i>
+              <span>Facebook</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="triage-panel">
+          <div class="triage-head">
+            <h3 class="heading-5">Triagem rápida para WhatsApp</h3>
+            <p class="body-6">Selecione o equipamento e o serviço desejado para montar automaticamente sua mensagem de atendimento.</p>
+          </div>
+
+          <form class="triage-form" data-triage-form novalidate>
+            <div class="triage-block">
+              <span class="triage-label body-5">1. Qual equipamento precisa de atenção?</span>
+              <div class="equip-selector">
+                <button class="equip-pill body-5" type="button" data-equip-btn="Computador" aria-pressed="true">Computador</button>
+                <button class="equip-pill body-5" type="button" data-equip-btn="Notebook" aria-pressed="false">Notebook</button>
+                <button class="equip-pill body-5" type="button" data-equip-btn="Nobreak" aria-pressed="false">Nobreak</button>
+                <button class="equip-pill body-5" type="button" data-equip-btn="Impressora" aria-pressed="false">Impressora</button>
+                <button class="equip-pill body-5" type="button" data-equip-btn="Outro" aria-pressed="false">Outro</button>
+              </div>
+            </div>
+
+            <div class="triage-block">
+              <span class="triage-label body-5">2. Serviço principal</span>
+              <div class="equip-selector" data-symptom-chips></div>
+            </div>
+
+            <div class="triage-inputs">
+              <div class="triage-block">
+                <label class="triage-label body-5" for="triagem-nome">Seu nome</label>
+                <input class="field-input" id="triagem-nome" name="nome" type="text" autocomplete="name" placeholder="Ex.: João Silva" required>
+              </div>
+              <div class="triage-block">
+                <label class="triage-label body-5" for="triagem-detalhes">Observação breve (opcional)</label>
+                <input class="field-input" id="triagem-detalhes" name="detalhes" type="text" placeholder="Ex.: Preciso manter os arquivos">
+              </div>
+            </div>
+
+            <div class="wa-preview" aria-live="polite">
+              <span class="wa-preview-label caption-4 mono">Prévia da mensagem</span>
+              <p class="wa-preview-text body-6" data-wa-preview>Olá, gostaria de solicitar uma avaliação técnica. Equipamento: Computador. Serviço: Formatação preservando arquivos.</p>
+            </div>
+
+            <button class="btn btn--on-dark btn--lg button-md" type="submit">
+              <svg class="app-icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+              <span>Iniciar atendimento no WhatsApp</span>
+            </button>
+            <p class="field-help caption-2" data-form-help aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="links">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo-plate">
+            <img src="img/logo-visao.png" alt="Visão Informática" width="118" height="32">
+          </div>
+          <p class="body-6">Assistência técnica especializada em computadores, notebooks, nobreaks e impressoras em Pimenta Bueno, RO.</p>
+        </div>
+
+        <ul class="footer-list body-6" aria-label="Navegação da página">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#processo">Como trabalhamos</a></li>
+          <li><a href="#servicos">Bancada e serviços</a></li>
+          <li><a href="#sobre">Sobre a loja</a></li>
+          <li><a href="#faq">Perguntas frequentes</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+
+        <ul class="footer-list body-6" aria-label="Canais oficiais e documentos">
+          <li><a href="https://api.whatsapp.com/send?phone=556934517869" target="_blank" rel="noopener">WhatsApp (69) 3451-7869</a></li>
+          <li><a href="mailto:suporte@visaoinformaticapb.com.br">suporte@visaoinformaticapb.com.br</a></li>
+          <li><a href="https://www.instagram.com/visaoinformatica/" target="_blank" rel="noopener">Instagram @visaoinformatica</a></li>
+          <li><a href="https://www.facebook.com/VisaoInformaticaPB" target="_blank" rel="noopener">Facebook VisaoInformaticaPB</a></li>
+          <li><button class="footer-link-btn body-6" type="button" data-open-dialog="privacyDialog">Política de Privacidade</button></li>
+          <li><button class="footer-link-btn body-6" type="button" data-open-dialog="termsDialog">Termos de Uso</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom caption-2">
+        <p>© 2026 Visão Informática. Todos os direitos reservados.</p>
+        <p>Av. Presidente Kennedy, 292, Pimenta Bueno, RO</p>
       </div>
     </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="bg-dark text-white text-center py-3">
-    <p class="mb-0">© 2025 Visão Informática. Todos os direitos reservados.</p>
   </footer>
 
-  <!-- Bootstrap JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <!-- Script personalizado -->
-  <script src="js/script.js"></script>
+  <a class="wa-float button-sm" href="#contato" aria-label="Abrir triagem de atendimento no WhatsApp">
+    <svg class="app-icon app-icon--sm" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+    <span>Orçamento rápido</span>
+  </a>
+
+  <dialog class="modal-dialog" id="privacyDialog" aria-labelledby="privacyDialogTitle">
+    <div class="dialog-head">
+      <h2 class="heading-5" id="privacyDialogTitle">Política de Privacidade</h2>
+      <button class="dialog-close" type="button" data-dialog-close aria-label="Fechar política de privacidade">
+        <i class="ph ph-x" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="modal-dialog-body">
+      <div class="prose-block">
+        <h3 class="title-3">1. Dados coletados no atendimento</h3>
+        <p class="body-6">Os formulários desta página apenas preparam a mensagem encaminhada por você ao nosso canal oficial no WhatsApp. Não armazenamos dados bancários neste site.</p>
+      </div>
+      <div class="prose-block">
+        <h3 class="title-3">2. Finalidade e contato</h3>
+        <p class="body-6">As informações de contato informadas são usadas exclusivamente para atendimento e elaboração de orçamento técnico na Visão Informática (Av. Presidente Kennedy, 292, Pimenta Bueno, RO, suporte@visaoinformaticapb.com.br).</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="modal-dialog" id="termsDialog" aria-labelledby="termsDialogTitle">
+    <div class="dialog-head">
+      <h2 class="heading-5" id="termsDialogTitle">Termos de Uso</h2>
+      <button class="dialog-close" type="button" data-dialog-close aria-label="Fechar termos de uso">
+        <i class="ph ph-x" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="modal-dialog-body">
+      <div class="prose-block">
+        <h3 class="title-3">1. Orçamentos e serviços em bancada</h3>
+        <p class="body-6">As descrições de atendimento em computadores, notebooks, nobreaks e impressoras servem como referência técnica e são confirmadas após análise direta do equipamento.</p>
+      </div>
+      <div class="prose-block">
+        <h3 class="title-3">2. Autorização de reparo</h3>
+        <p class="body-6">Toda substituição de componente ou reparo físico ocorre somente após diagnóstico na loja e aprovação expressa do cliente.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="modal-dialog modal-dialog--lightbox" id="lightboxDialog" aria-label="Visualização ampliada da fotografia">
+    <div class="dialog-head">
+      <span class="caption-2" data-lightbox-caption></span>
+      <button class="dialog-close" type="button" data-dialog-close aria-label="Fechar ampliação">
+        <i class="ph ph-x" aria-hidden="true"></i>
+      </button>
+    </div>
+    <img class="lightbox-img" data-lightbox-img src="img/interior-loja.jpeg" alt="Fotografia ampliada da Visão Informática">
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js" defer></script>
+  <script src="js/hairline-kernel.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/bancada.js" defer></script>
 </body>
 </html>
